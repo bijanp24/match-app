@@ -1,14 +1,15 @@
-<nav class="navbar">
-  <div class="nav-container">
-    <a routerLink="/" class="brand">MatchApp</a>
-    <div class="nav-links">
-      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
-      <a routerLink="/users" routerLinkActive="active">Users</a>
-      <a routerLink="/matches" routerLinkActive="active">Matches</a>
+<p-menubar [model]="menuItems" styleClass="p-mb-3">
+  <ng-template pTemplate="start">
+    <div class="p-d-flex p-ai-center">
+      <i class="pi pi-heart-fill p-mr-2" style="color: #1976d2; font-size: 1.5rem;"></i>
+      <span class="p-text-bold" style="font-size: 1.25rem; color: #1976d2;">MatchApp</span>
     </div>
-  </div>
-</nav>
+  </ng-template>
+</p-menubar>
 
 <main class="main-content">
   <router-outlet />
 </main>
+
+<p-toast></p-toast>
+<p-confirmDialog></p-confirmDialog>
