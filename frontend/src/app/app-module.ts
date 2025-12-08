@@ -6,7 +6,6 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { Home } from './components/home/home';
-import { UsersListComponent } from './components/users-list/users-list';
 import { MatchesList } from './components/matches-list/matches-list';
 import { UserDetail } from './components/user-detail/user-detail';
 import { MatchDetail } from './components/match-detail/match-detail';
@@ -15,7 +14,6 @@ import { MatchDetail } from './components/match-detail/match-detail';
   declarations: [
     App,
     Home,
-    UsersListComponent,
     MatchesList,
     UserDetail,
     MatchDetail
